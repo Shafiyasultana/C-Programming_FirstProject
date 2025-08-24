@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1709964511 source:c:\users\shafi\onedrive\documents\codeblocks_project\project_1\main.c
+	<stdio.h>
+	<stdlib.h>
+	"array.h"
+
+1709966813 c:\users\shafi\onedrive\documents\codeblocks_project\project_1\array.h
+
